@@ -168,8 +168,9 @@ export default function Home() {
           </nav>
 
           <a
-            href="#download"
+            href="https://indno1.com/?popup=download" 
             className="rounded-full bg-yellow-400 px-5 py-2 font-bold text-black shadow-[0_0_25px_rgba(250,204,21,.5)]"
+            title="BABU88 App Download"
           >
             Download
           </a>
@@ -220,10 +221,16 @@ export default function Home() {
                 <p className="mt-3 text-sm leading-6 text-white/60">
                   {item.details}
                 </p>
-
+<a 
+              href="https://indno1.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-full max-w-xs block"
+              title={ `${item.title} Read Article` }
+            >
                 <button className="mt-5 rounded-full bg-yellow-400 px-5 py-2 text-sm font-bold text-black">
                   Read Article
-                </button>
+                </button></a>
               </div>
             </div>
           ))}
@@ -254,10 +261,16 @@ export default function Home() {
                 <h3 className="mt-4 text-2xl font-black">{post.title}</h3>
 
                 <p className="mt-3 text-white/60">{post.details}</p>
-
+<a 
+              href="https://indno1.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-full max-w-xs block"
+              title={ `${post.title} Read More` }
+            >
                 <button className="mt-5 rounded-full border border-yellow-400/30 px-5 py-2 text-sm font-semibold text-yellow-400 transition hover:bg-yellow-400 hover:text-black">
                   Read More
-                </button>
+                </button></a>
               </div>
             </div>
           ))}

@@ -13,8 +13,33 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ludo Players",
-  description: "Premium Gaming Experience",
+  title: "Babu88 – Sports Betting and Online Casino Website in Bangladesh",
+
+  description:
+    "Start playing on Babu88 official site in Bangladesh. Bets on cricket and other sports, online casino, slots, and live dealer games. Sign up and get up to 12,000 BDT welcome bonus.",
+
+  keywords: [
+    "babu88",
+    "babu88 bangladesh",
+    "babu88 casino",
+    "babu88 betting",
+    "sports betting bangladesh",
+    "online casino bangladesh",
+    "live casino",
+    "cricket betting",
+    "slots games",
+    "live dealer games",
+    "casino games",
+    "online betting",
+    "teen patti",
+    "sportsbook",
+    "aviator game",
+    "mobile betting app",
+    "bangladesh betting site",
+    "casino bonus",
+    "12,000 BDT bonus",
+    "real cash games",
+  ],  
 };
 
 export default function RootLayout({
